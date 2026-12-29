@@ -1,5 +1,4 @@
 # EVALUATION-OF-RADAR-RANGE-USING-SCILAB
-Evaluation of Radar Range using SCILAB: This experiment involves simulating the radar range equation using SCILAB to calculate the maximum detection range of a target based on transmitted power, antenna gain, target radar cross-section, and receiver sensitivity. It helps understand the factors affecting radar detection range and performance.
 # Aim: 
 To calculate the maximum range of a radar system using the Radar Range Equation and verify the results 
 through SCILAB programming. 
@@ -24,10 +23,9 @@ range at which a radar can detect a target.
 8. Display the Output: Display the maximum radar detection range in metres or kilometres.
 
 9. Verify the Result: Analyse the output and study the effect of different radar parameters on the maximum detection range.
-# TABULATION 
-
 # MODEL GRAPH 
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/0cea3a3c-2af7-4391-b8ff-d6241e475358" />
 
-# CALCULATION 
 
 # RESULT
+ thus the of Radar Range using SCILAB: This experiment involves simulating the radar range equation using SCILAB to calculate the maximum detection range of a target based on transmitted power, antenna gain, target radar cross-section, and receiver sensitivity. It helps understand the factors affecting radar detection range and performance.
